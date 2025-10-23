@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EduBoard | Rayulu M</title>
+    <link rel="icon" type="image/jpeg" href="images/Rayulu Profile Pic.jpg">
+    <link rel="shortcut icon" type="image/jpeg" href="images/Rayulu Profile Pic.jpg">
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css" integrity="sha384-JcKb8q3iqJ61gNV9KGb8thSsNjpSL0n8PARn9HuZOnIxN0hoP+VmmDGMN5t9UJ0Z" crossorigin="anonymous">
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js" integrity="sha384-DfXdz2htPH0lsSSs5nCTpuj/zy4C+OGpamoFVy38MVBnE+IbbVYUew+OrCXaRkfj" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js" integrity="sha384-9/reFTGAW83EW2RDu2S0VKaIzap3H66lZH81PoYlFhbGU+6BZp6G7niu735Sk7lN" crossorigin="anonymous"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js" integrity="sha384-B4gt1jrGC7Jh4AgTPSdUtOBvfO8shuf57BaghqFfPlYxofvL8/KUEfYiJOMMV+rV" crossorigin="anonymous"></script>
+
+</head>
+<body>
+    <nav class="sidebar">
+        <div class="sidebar-header">
+            <h2>EduBoard</h2>
+        </div>
+        <ul class="sidebar-menu">
+            <li><a href="#dashboard" data-section="dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+            <li><a href="#subjects" data-section="subjects"><i class="fas fa-book"></i> Subjects</a></li>
+            <li><a href="#attendance" data-section="attendance"><i class="fas fa-calendar-check"></i> Attendance</a></li>
+            <li><a href="#profile" data-section="profile"><i class="fas fa-user"></i> Profile</a></li>
+            <li><a href="#settings" data-section="settings"><i class="fas fa-cog"></i> Settings</a></li>
+            <li><a href="#social" data-section="social"><i class="fas fa-share-alt"></i> Social Media</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-content">
+        <header class="top-header">
+            <div class="header-left">
+                <button class="hamburger-menu" aria-label="Toggle navigation menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                <h1>Dashboard</h1>
+            </div>
+            <div class="header-right">
+                <div class="notifications">
+                    <i class="fas fa-bell"></i>
+                    <span class="notification-badge">3</span>
+                </div>
+                <div class="profile">
+                    <img src="images/Rayulu Profile Pic.jpg" alt="Student Avatar" class="avatar">
+                    <span class="student-name">Rayulu M</span>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section id="dashboard" class="content-section active">
+                <section class="overview-cards">
+                    <div class="card">
+                        <h3>GPA</h3>
+                        <p class="metric">6.8</p>
+                    </div>
+                    <div class="card">
+                        <h3>Attendance %</h3>
+                        <p class="metric">95%</p>
+                    </div>
+                    <div class="card">
+                        <h3>Assignments Due</h3>
+                        <p class="metric">5</p>
+                    </div>
+                    <div class="card">
+                        <h3>Total Credits</h3>
+                        <p class="metric">120</p>
+                    </div>
+                </section>
+
+                <section class="progress-section">
+                    <h2>Subject Progress</h2>
+                    <table class="progress-table">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Progress</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Mathematics</td>
+                                <td><div class="progress-bar"><div class="progress-fill" style="width: 85%"></div></div></td>
+                            </tr>
+                            <tr>
+                                <td>Physics</td>
+                                <td><div class="progress-bar"><div class="progress-fill" style="width: 70%"></div></div></td>
+                            </tr>
+                            <tr>
+                                <td>Chemistry</td>
+                                <td><div class="progress-bar"><div class="progress-fill" style="width: 90%"></div></div></td>
+                            </tr>
+                            <tr>
+                                <td>Computer Science</td>
+                                <td><div class="progress-bar"><div class="progress-fill" style="width: 80%"></div></div></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </section>
+
+                <section class="deadlines-section">
+                    <h2>Upcoming Deadlines</h2>
+                    <ul class="deadlines-list">
+                        <li>
+                            <div class="deadline-item">
+                                <span class="date-badge">Oct 25</span>
+                                <div class="deadline-details">
+                                    <h4>Math Assignment 3</h4>
+                                    <p>Submit calculus problems</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="deadline-item">
+                                <span class="date-badge">Oct 28</span>
+                                <div class="deadline-details">
+                                    <h4>Physics Lab Report</h4>
+                                    <p>Experiment on motion</p>
+                                </div>
+                            </div>
+                        </li>
+                        <li>
+                            <div class="deadline-item">
+                                <span class="date-badge">Nov 2</span>
+                                <div class="deadline-details">
+                                    <h4>Chemistry Quiz</h4>
+                                    <p>Organic chemistry</p>
+                                </div>
+                            </div>
+                        </li>
+                    </ul>
+                </section>
+            </section>
+
+            <section id="subjects" class="content-section">
+                <h2>Subjects</h2>
+                <div class="subjects-list">
+                    <div class="subject-card">
+                        <h3>Mathematics</h3>
+                        <p>Advanced Calculus and Linear Algebra</p>
+                        <span class="subject-code">MATH 301</span>
+                    </div>
+                    <div class="subject-card">
+                        <h3>Physics</h3>
+                        <p>Quantum Mechanics and Thermodynamics</p>
+                        <span class="subject-code">PHYS 201</span>
+                    </div>
+                    <div class="subject-card">
+                        <h3>Chemistry</h3>
+                        <p>Organic Chemistry and Biochemistry</p>
+                        <span class="subject-code">CHEM 101</span>
+                    </div>
+                    <div class="subject-card">
+                        <h3>Computer Science</h3>
+                        <p>Data Structures and Algorithms</p>
+                        <span class="subject-code">CS 250</span>
+                    </div>
+                </div>
+            </section>
+
+            <section id="attendance" class="content-section">
+                <h2>Attendance</h2>
+                <table class="attendance-table">
+                    <thead>
+                        <tr>
+                            <th>Subject</th>
+                            <th>Total Classes</th>
+                            <th>Attended</th>
+                            <th>Percentage</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Mathematics</td>
+                            <td>30</td>
+                            <td>28</td>
+                            <td>93%</td>
+                        </tr>
+                        <tr>
+                            <td>Physics</td>
+                            <td>25</td>
+                            <td>22</td>
+                            <td>88%</td>
+                        </tr>
+                        <tr>
+                            <td>Chemistry</td>
+                            <td>28</td>
+                            <td>26</td>
+                            <td>93%</td>
+                        </tr>
+                        <tr>
+                            <td>Computer Science</td>
+                            <td>32</td>
+                            <td>30</td>
+                            <td>94%</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section id="profile" class="content-section">
+                <h2>Student Profile</h2>
+                <div class="profile-card">
+                    <img src="images/Rayulu Profile Pic.jpg" alt="Student Profile Picture" class="profile-pic">
+                    <div class="profile-details">
+                        <h3>Rayulu M</h3>
+                        <p><strong>Roll No:</strong> 7</p>
+                        <p><strong>Email:</strong> dasaradharam109@gmail.com</p>
+                        <p><strong>College:</strong> Lovely Professional University</p>
+                        <p><strong>Department:</strong> CSE</p>
+                    </div>
+                </div>
+            </section>
+
+            <section id="settings" class="content-section">
+                <h2>Settings</h2>
+                <div class="settings-options">
+                    <div class="setting-item">
+                        <label for="notifications">Enable Notifications</label>
+                        <input type="checkbox" id="notifications" checked>
+                    </div>
+                    <div class="setting-item">
+                        <label for="theme">Theme</label>
+                        <select id="theme">
+                            <option value="light">Light</option>
+                            <option value="dark">Dark</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <label for="language">Language</label>
+                        <select id="language">
+                            <option value="en">English</option>
+                            <option value="es">Spanish</option>
+                        </select>
+                    </div>
+                    <div class="setting-item">
+                        <label for="privacy">Privacy Settings</label>
+                        <button>Manage Privacy</button>
+                    </div>
+                </div>
+            </section>
+
+            <section id="social" class="content-section">
+                <h2>Social Media</h2>
+                <div class="social-media-grid">
+                    <a href="https://api.whatsapp.com/send/?phone=919014865154&text=Hello%21+I+visited+your+EduBoard+student+dashboard+and+would+like+to+connect+regarding+your+work+or+collaboration+opportunities.&type=phone_number&app_absent=0" target="_blank" class="social-link whatsapp">
+                        <i class="fab fa-whatsapp"></i>
+                        <span>WhatsApp</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/rayulu-mukku/" target="_blank" class="social-link linkedin">
+                        <i class="fab fa-linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://x.com/rayulu_" target="_blank" class="social-link twitter">
+                        <i class="fab fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                    <a href="https://github.com/rayulu7" target="_blank" class="social-link github">
+                        <i class="fab fa-github"></i>
+                        <span>GitHub</span>
+                    </a>
+                    <a href="https://gitlab.com/Rayulu" target="_blank" class="social-link gitlab">
+                        <i class="fab fa-gitlab"></i>
+                        <span>GitLab</span>
+                    </a>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const sidebarLinks = document.querySelectorAll('.sidebar-menu a');
+            const contentSections = document.querySelectorAll('.content-section');
+            const hamburgerMenu = document.querySelector('.hamburger-menu');
+            const sidebar = document.querySelector('.sidebar');
+
+           
+            sidebarLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const sectionId = this.getAttribute('data-section');
+
+                    
+                    contentSections.forEach(section => {
+                        section.classList.remove('active');
+                    });
+
+                    
+                    const targetSection = document.getElementById(sectionId);
+                    if (targetSection) {
+                        targetSection.classList.add('active');
+                    }
+
+                    
+                    sidebarLinks.forEach(link => link.classList.remove('active'));
+                    this.classList.add('active');
+
+                    
+                    if (window.innerWidth <= 1024) {
+                        sidebar.classList.remove('show');
+                    }
+                });
+            });
+
+            
+            hamburgerMenu.addEventListener('click', function() {
+                sidebar.classList.toggle('show');
+            });
+
+            
+            document.addEventListener('click', function(e) {
+                if (window.innerWidth <= 1024 && !sidebar.contains(e.target) && !hamburgerMenu.contains(e.target)) {
+                    sidebar.classList.remove('show');
+                }
+            });
+
+           
+            window.addEventListener('resize', function() {
+                if (window.innerWidth > 1024) {
+                    sidebar.classList.remove('show');
+                }
+            });
+
+            
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && sidebar.classList.contains('show')) {
+                    sidebar.classList.remove('show');
+                }
+            });
+
+            
+            document.querySelector('[data-section="dashboard"]').classList.add('active');
+        });
+    </script>
+</body>
+</html>
